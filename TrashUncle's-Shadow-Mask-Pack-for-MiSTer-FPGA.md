@@ -1,4 +1,4 @@
-# Wiki - Filter Previews
+# Filter Previews
 
 For now, basically it's just a preview of what each filter pattern looks like.
 
