@@ -48,3 +48,21 @@ For now, basically it's just a preview of what each filter pattern looks like.
 
 ### Simple_Rectangle_Soft.txt
 ![Simple_Rectangle_Soft.txt](https://i.imgur.com/vbRMn58.png)
+
+
+## Realistic
+
+### JVC_Basic.txt
+![JVC_Basic.txt](https://i.imgur.com/uix5Scx.png)
+
+### JVC_Basic_Soft.txt
+![JVC_Basic_Soft.txt](https://i.imgur.com/V1HWAt4.png)
+
+### JVC_LamerDeluxe.txt
+![JVC_LamerDeluxe.txt](https://i.imgur.com/uDFTP6O.png)
+
+### JVC_LamerDeluxe-MonoBright.txt
+![JVC_LamerDeluxe-MonoBright.txt](https://i.imgur.com/ksx3bBl.png)
+
+### JVC_LamerDeluxe-MonoSoftGlow.txt
+![JVC_LamerDeluxe-MonoSoftGlow.txt](https://i.imgur.com/4ziqMo8.png)
