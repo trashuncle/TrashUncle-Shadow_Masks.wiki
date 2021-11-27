@@ -2,6 +2,9 @@
 
 For now, basically it's just a preview of what each filter pattern looks like.
 
+Right-click to open in New Tab if you want to zoom in for more detail. 
+Masks are limited to 8x8, so they are very small.
+
 ## Non-Real CRT Shapes
 
 ### Diag_CRT-BrightStripe.txt
